@@ -1,0 +1,37 @@
+:root {
+  --yesil: #1f9a5e;
+  --zemin: #f5f6f4;
+  --kart: #ffffff;
+  --yazi: #1b1f1c;
+  --soluk: #5f6862;
+  --cizgi: #e3e6e2;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --yesil: #3cc07f; --zemin: #0d0f0e; --kart: #1a1d1b; --yazi: #eef1ee; --soluk: #9aa39d; --cizgi: #2a2f2c; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--zemin);
+  color: var(--yazi);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+header { text-align: center; margin-bottom: 32px; }
+header img { border-radius: 16px; box-shadow: 0 6px 20px rgb(0 0 0 / 0.12); }
+h1 { font-size: 30px; line-height: 1.2; margin: 16px 0 6px; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+p { margin: 0 0 12px; }
+.alt { color: var(--soluk); font-size: 15px; }
+a { color: var(--yesil); }
+section { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 18px; padding: 8px 24px 20px; margin-bottom: 24px; }
+section > h1:first-child { font-size: 26px; }
+.ozet { background: color-mix(in srgb, var(--yesil) 12%, transparent); border-radius: 12px; padding: 14px 16px; margin-top: 20px; font-weight: 500; }
+.kutu { text-align: center; padding: 8px 0 4px; }
+.dugme { display: inline-block; background: var(--yesil); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 12px; }
+details { border-top: 1px solid var(--cizgi); padding: 12px 0; }
+details:last-of-type { border-bottom: 1px solid var(--cizgi); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 8px 0 0; color: var(--soluk); }
+footer { text-align: center; font-size: 15px; }
